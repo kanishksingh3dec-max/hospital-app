@@ -1,0 +1,9 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Starting Hospital Application build"
+      - test -f app.py
+      - cat app.py
+      - echo "Build successful"
