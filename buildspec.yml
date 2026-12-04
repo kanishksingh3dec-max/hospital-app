@@ -5,5 +5,11 @@ phases:
     commands:
       - echo "Starting Hospital Application build"
       - test -f app.py
+      - test -f appspec.yml
       - cat app.py
       - echo "Build successful"
+
+artifacts:
+  files:
+    - app.py
+    - appspec.yml
