@@ -1,2 +1,3 @@
 def calculate_balance(total_bill, amount_paid):
     return total_bill - amount_paid
+# Git practical exercise
